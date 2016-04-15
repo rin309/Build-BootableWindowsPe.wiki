@@ -3,8 +3,11 @@ https://github.com/morokoshi/Build-BootableWindowsPe/releases
 
 ## システム要件
 Windows Management Framework 4.0 (PowerShell 4.0)
+
 http://www.microsoft.com/ja-jp/download/details.aspx?id=40855
+
 Windows ADK
+
 https://msdn.microsoft.com/ja-jp/windows/hardware/dn913721.aspx
 
 ## 自動追加対応ソフトウェア
