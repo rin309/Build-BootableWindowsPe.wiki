@@ -13,5 +13,7 @@ https://www.symantec.com/ja/jp/ghost-solution-suite/
 
 ## 使い方
 1.MainScript.ps1を右クリックしてから"PowerShellとして実行"をクリックします
+
 2.必要に応じて"稼働させるPCのプラットフォーム" "Windows PEプロジェクトの保存先 (作業フォルダー)"を変更します
+
 3."作成の開始 (この画面は閉じます)"をクリックします
