@@ -1,19 +1,6 @@
 ## ダウンロード
 https://github.com/morokoshi/Build-BootableWindowsPe/releases
 
-## システム要件
-Windows Management Framework 4.0 (PowerShell 4.0)
-
-http://www.microsoft.com/ja-jp/download/details.aspx?id=40855
-
-Windows ADK
-
-https://msdn.microsoft.com/ja-jp/windows/hardware/dn913721.aspx
-
-## 自動追加対応ソフトウェア
-Symantec Ghost (ghost32.exe, ghost64.exe)
-https://www.symantec.com/ja/jp/ghost-solution-suite/
-
 ## 使い方
 1.MainScript.ps1を右クリックしてから"PowerShellとして実行"をクリックします
 ![image](https://cloud.githubusercontent.com/assets/760251/14570027/2133e134-037d-11e6-95fb-06d50911c6af.png)
