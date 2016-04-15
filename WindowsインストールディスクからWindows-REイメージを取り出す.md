@@ -1,0 +1,15 @@
+> この操作には時間がかかります。2回目以降の操作を不要にするために、手順4のWinre.wimは分かる場所に管理しましょう。
+
+1. "ツール"を開きます。
+
+2. "コピーする (作成中にキャンセルはできません)"をクリックします。
+![image](https://cloud.githubusercontent.com/assets/760251/14570163/c54e3742-037d-11e6-858b-53dc8314da81.png)
+
+3. Windowsインストールディスク内の Sources\Install.wim か Sources\Install.esd を選択します。
+![image](https://cloud.githubusercontent.com/assets/760251/14570180/e6a0ae34-037d-11e6-8cc8-22472961a4a7.png)
+
+4. Winre.wim を保存します。
+
+> 展開が完了後、自動でファイルパスが挿入されます。
+![image](https://cloud.githubusercontent.com/assets/760251/14570314/9f71608e-037e-11e6-8c2e-c616f9907aa3.png)
+
