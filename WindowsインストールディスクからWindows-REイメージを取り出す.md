@@ -10,6 +10,8 @@
 
 4. Winre.wim を保存します。
 
+> 複数のWindows用Winre.wimを管理される場合は、ファイル名を「Windows 10 ,Version 1511, 64ビット版用Winre.wim」など、ファイル名を変更してください。
+
 > 展開が完了後、自動でファイルパスが挿入されます。
 ![image](https://cloud.githubusercontent.com/assets/760251/14570314/9f71608e-037e-11e6-8c2e-c616f9907aa3.png)
 
