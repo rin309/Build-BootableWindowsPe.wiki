@@ -1,5 +1,13 @@
 > 動作を保証するものではありません
 
+特別設定は必要ありません。
+
+## Windows PE
+
+![image](https://cloud.githubusercontent.com/assets/760251/14582455/64dcb000-0440-11e6-9c70-5f4e0cd2a62b.png)
+
+## Windows RE
+
 ![image](https://cloud.githubusercontent.com/assets/760251/14570410/077624da-037f-11e6-9f18-28fa9878426a.png)
 ![image](https://cloud.githubusercontent.com/assets/760251/14570416/100f6fca-037f-11e6-91ec-ee4a58c4b6ac.png)
 ![image](https://cloud.githubusercontent.com/assets/760251/14570424/1841d304-037f-11e6-9461-3c43d0b8bfab.png)
