@@ -1,3 +1,7 @@
+## 用途
+Windowsが起動できなくなったときなどに、何かと役に立つかもしれない Windows PE や
+Windows RE のISOイメージ作成支援ツールです。
+
 ## ダウンロード
 https://github.com/morokoshi/Build-BootableWindowsPe/releases
 
