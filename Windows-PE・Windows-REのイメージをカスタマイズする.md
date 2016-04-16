@@ -27,3 +27,6 @@ CleanUp-BuildedPe.bat
 
 * **Windows PE Builder\Base\ExportReFromWim.txt** 
 Export-WindowsRe.bat
+
+### Windows PEのイメージに追加するパッケージを選択できます。この選択結果は Build-Pe.bat に反映されます。
+![image](https://cloud.githubusercontent.com/assets/760251/14582378/2f066176-043e-11e6-89aa-c689f2978637.png)
