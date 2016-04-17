@@ -4,4 +4,4 @@
 https://www.microsoft.com/ja-jp/software-download/windows10ISO
 
 ## Windows 8.1
-https://www.microsoft.com/ja-jp/software-download/windows10ISO
+https://www.microsoft.com/ja-jp/software-download/windows8ISO
