@@ -1,5 +1,5 @@
 > Windows PE for Windows 10をサポートしているのはSymantec Ghost Solution 3.1からとなります。
-https://support.symantec.com/en_US/article.HOWTO124440.html
+> https://support.symantec.com/en_US/article.HOWTO124440.html
 
 > 動作を保証するものではありません
 
