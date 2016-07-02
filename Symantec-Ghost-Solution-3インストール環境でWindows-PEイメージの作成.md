@@ -2,7 +2,9 @@
 
 > 動作を保証するものではありません
 
-特別設定は必要ありません。
+## startnet.cmdファイルの編集
+標準で"/ib /fdsp /split=2048"が指定されております。
+設定が必要な場合は、"Base/x64/Windows/System32/startnet.cmd"か"Base/x86/Windows/System32/startnet.cmd"を修正してください。
 
 ## Windows PE
 
