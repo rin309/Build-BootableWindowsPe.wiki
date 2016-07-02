@@ -1,3 +1,13 @@
+## あらかじめWindowsのインストールディスクのISOイメージを入手する
+> インストールディスク作成時に表示されるEULAに従って、その範囲での利用が可能となります。
+
+* Windows 10
+https://www.microsoft.com/ja-jp/software-download/windows10ISO
+
+* Windows 8.1
+https://www.microsoft.com/ja-jp/software-download/windows8ISO
+
+## 手順
 > この操作には時間がかかります。2回目以降の操作を不要にするために、手順4のWinre.wimは分かる場所に管理しましょう。
 
 1. "ツール"を開きます。
