@@ -13,7 +13,7 @@ https://www.microsoft.com/ja-jp/software-download/windows8ISO
 1. "ツール"を開きます。
 
 2. "コピーする (作成中にキャンセルはできません)"をクリックします。
-![image](https://cloud.githubusercontent.com/assets/760251/14570163/c54e3742-037d-11e6-858b-53dc8314da81.png)
+![image](https://cloud.githubusercontent.com/assets/760251/21286352/920c1c22-c494-11e6-8d7a-7720bcfb6a7f.png)
 
 3. Windowsインストールディスク内の Sources\Install.wim か Sources\Install.esd を選択します。
 ![image](https://cloud.githubusercontent.com/assets/760251/14570180/e6a0ae34-037d-11e6-8cc8-22472961a4a7.png)
