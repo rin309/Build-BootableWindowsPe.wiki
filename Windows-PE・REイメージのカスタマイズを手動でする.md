@@ -12,4 +12,4 @@
 rd "%PeDirectory%\mount" /s /q 
 rd "%PeDirectory%" /s /q " の記述を消す
 
-https://github.com/morokoshi/Build-BootableWindowsPe/blob/master/Windows%20PE%20Builder/Windows%20PE%20Builder/Base/BuildPe.txt
+https://github.com/morokoshi/Build-BootableWindowsPe/blob/master/Windows%20PE%20Builder/Windows%20PE%20Builder/Templates/Base/BuildPe.txt
